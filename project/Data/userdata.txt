@@ -1,0 +1,140 @@
+Customer Information:
+Name : Name               : 
+Phone : Phone Number : 
+Address : Address            : 
+----------
+Customer Information:
+Name : Fahmida Islam Bayan 
+Phone : 01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone : 01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone : 01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+----------
+Customer Information:
+Name :  Fahmida Islam Bayan
+Phone : 01622148604
+Address :  D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+
+----------
+Customer Information:
+Name :  Fahmida Islam Bayan
+Phone : 01622148604
+Address :  D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+Organic Baby Spinach 1.0 kg --- Price:70.0Tk
+RIVOLO Cherry Tomatoes 3.0 kg --- Price:450.0Tk
+KILO'TJE IETS Potatoes 2.0 kg --- Price:60.0Tk
+Small Red Onions 2.0 kg --- Price:100.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone :  01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone :  01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone :  01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone : 01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+Organic Baby Spinach 1.0 kg --- Price:70.0Tk
+RIVOLO Cherry Tomatoes 3.0 kg --- Price:450.0Tk
+KILO'TJE IETS Potatoes 2.0 kg --- Price:60.0Tk
+Small Red Onions 1.0 kg --- Price:50.0Tk
+Stoplight Capsicum 1.0 kg --- Price:76.0Tk
+Total Price : 706.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone : 01622148604
+Address :  D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+
+----------
+Customer Information:
+Name :  Fahmida Islam Bayan
+Phone : 01622148604
+Address : D/14A&B, Milk Vita, Pallabi, Mirpur-7
+List of Items: 
+Organic Baby Spinach 1.0 kg --- Price:70.0Tk
+RIVOLO Cherry Tomatoes 2.0 kg --- Price:300.0Tk
+KILO'TJE IETS Potatoes 2.0 kg --- Price:60.0Tk
+Small Red Onions 2.0 kg --- Price:100.0Tk
+Stoplight Capsicum 1.0 kg --- Price:76.0Tk
+Total Price : 606.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : Fahmida Islam Bayan
+Phone : 01673595728
+Address : pallabi,Dhaka-1216
+List of Items: 
+Organic Baby Spinach 1.0 kg --- Price:70.0Tk
+RIVOLO Cherry Tomatoes 3.0 kg --- Price:450.0Tk
+KILO'TJE IETS Potatoes 2.0 kg --- Price:60.0Tk
+Small Red Onions 2.0 kg --- Price:100.0Tk
+Stoplight Capsicum 1.0 kg --- Price:76.0Tk
+OCADO Organic Cauliflower 0.5 kg --- Price:32.5Tk
+Total Price : 788.5Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : rtgdfvs
+Phone : 01534204006
+Address : fggfh
+List of Items: 
+RIVOLO Cherry Tomatoes 2.0 kg --- Price:300.0Tk
+KILO'TJE IETS Potatoes 3.0 kg --- Price:90.0Tk
+Total Price : 390.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : rtgdfvs
+Phone : 01534204006
+Address : fggfh
+List of Items: 
+RIVOLO Cherry Tomatoes 2.0 kg --- Price:300.0Tk
+KILO'TJE IETS Potatoes 3.0 kg --- Price:90.0Tk
+Total Price : 390.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------RIVOLO Cherry Tomatoes 2.0 kg --- Price:300.0Tk
+KILO'TJE IETS Potatoes 3.0 kg --- Price:90.0Tk
+Total Price : 780.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
+Customer Information:
+Name : Rohid
+Phone : 01544283006
+Address : Dhaka
+List of Items: 
+Organic Baby Spinach 2.0 kg --- Price:140.0Tk
+RIVOLO Cherry Tomatoes 2.0 kg --- Price:300.0Tk
+KILO'TJE IETS Potatoes 2.0 kg --- Price:60.0Tk
+Total Price : 500.0Tk
+-------------------OrderConfirmed.Thank you for choosing us.-----------------
+----------
